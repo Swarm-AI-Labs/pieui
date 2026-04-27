@@ -146,7 +146,14 @@ export const getAjaxSubmit = (
             }
         }
 
-        const apiEndpoint = apiServer + 'api/ajax_content' + pathname
+        const normalizedApiServer = apiServer.endsWith('/')
+            ? apiServer.slice(0, -1)
+            : apiServer
+        const normalizedPathname = pathname.startsWith('/')
+            ? pathname
+            : `/${pathname}`
+        const apiEndpoint =
+            normalizedApiServer + '/api/ajax_content' + normalizedPathname
 
         setUiAjaxConfiguration(null)
 
