@@ -48,7 +48,6 @@ export default function Home() {
                 <PieBaseRoot
                     location={{ pathname: '/', search: '' }}
                     config={{ apiServer: 'http://localhost:8008/' }}
-                    initializePie={() => {}}
                 >
                     <UI uiConfig={staticConfig} />
                 </PieBaseRoot>

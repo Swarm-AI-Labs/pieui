@@ -23,9 +23,6 @@ function DynamicContent() {
                     <p className="text-zinc-500">Loading UI configuration...</p>
                 </div>
             }
-            initializePie={() => {
-                console.log('PieUI initialized')
-            }}
         />
     )
 }
