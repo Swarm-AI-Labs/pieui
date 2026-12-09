@@ -13,6 +13,7 @@ const EXPECTED_COMPONENTS = [
     'AutoRedirectCard',
     'HTMLEmbedCard',
     'IOEventsCard',
+    'TaskBoardCard',
 ]
 
 describe('Built-in component registration', () => {

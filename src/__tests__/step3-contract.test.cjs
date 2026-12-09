@@ -97,6 +97,7 @@ const EXPECTED_BUILTIN_COMPONENTS = [
     'AutoRedirectCard',
     'HTMLEmbedCard',
     'IOEventsCard',
+    'TaskBoardCard',
 ]
 
 const BUILTIN_COMPONENT_MODULES = [
@@ -162,6 +163,14 @@ const BUILTIN_COMPONENT_MODULES = [
         'components',
         'Common',
         'IOEventsCard',
+        'index.ts'
+    ),
+    path.join(
+        repoRoot,
+        'src',
+        'components',
+        'Common',
+        'TaskBoardCard',
         'index.ts'
     ),
 ]

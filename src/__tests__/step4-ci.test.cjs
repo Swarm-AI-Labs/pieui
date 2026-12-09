@@ -37,6 +37,7 @@ const EXPECTED_COMPONENTS_EXPORTS = [
     'DeviceStorageCard',
     'CloudStorageCard',
     'SecureStorageCard',
+    'TaskBoardCard',
 ]
 
 const EXPECTED_REGISTERED = [
@@ -48,6 +49,7 @@ const EXPECTED_REGISTERED = [
     'HiddenCard',
     'AutoRedirectCard',
     'IOEventsCard',
+    'TaskBoardCard',
 ]
 
 const DIST_FILES = [
